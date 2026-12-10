@@ -1,0 +1,53 @@
+@import 'tailwindcss';
+@import '@fontsource/poppins/latin-400.css';
+@import '@fontsource/poppins/latin-500.css';
+@import '@fontsource/poppins/latin-600.css';
+@import '@fontsource/poppins/latin-700.css';
+@import './fonts.css';
+@import '@fontsource/caprasimo';
+
+
+@theme {
+    --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+    --font-display: 'Caprasimo', Georgia, serif;
+    --color-red: #ca0809;
+    --color-red-deep: #9a0607;
+    --color-teal: #027361;
+    --color-teal-deep: #05413f;
+    --color-mustard: #faba59;
+    --color-ink: #05413f;
+    --color-ink-soft: #3d5a53;
+    --color-paper: #fff6e3;
+    --color-line: #ead9b4;
+}
+
+@layer base {
+    body { @apply bg-paper font-sans text-ink antialiased; }
+    ::selection { background: var(--color-mustard); color: var(--color-ink); }
+    :focus-visible { outline: 3px solid var(--color-teal); outline-offset: 2px; }
+    /* Same scrollbars as the shop: dark-teal thumb, thin. */
+    html { scrollbar-gutter: stable; }
+    * { scrollbar-width: thin; scrollbar-color: var(--color-teal-deep) transparent; }
+    ::-webkit-scrollbar { width: 10px; height: 10px; }
+    ::-webkit-scrollbar-thumb { background: var(--color-teal-deep); border: 2px solid transparent; background-clip: padding-box; border-radius: 999px; }
+}
+
+@layer components {
+    .a-card { @apply rounded-2xl bg-white ring-1 ring-line; }
+    .a-label { @apply mb-1 block text-[13px] font-semibold text-ink; }
+    .a-input { @apply block w-full rounded-xl border-0 bg-white px-3 py-2.5 text-[15px] text-ink ring-1 ring-line ring-inset placeholder:text-ink-soft/60 focus:ring-2 focus:ring-teal focus:outline-none; }
+    .a-btn { @apply inline-flex h-10 cursor-pointer items-center justify-center gap-2 rounded-full px-5 text-[14px] font-bold whitespace-nowrap transition-colors; }
+    .a-btn-primary { @apply bg-red text-white hover:bg-red-deep; }
+    .a-btn-ghost { @apply bg-white text-ink ring-1 ring-line ring-inset hover:bg-paper; }
+    .a-table { @apply w-full text-left text-[14px]; }
+    .a-table th { @apply border-b border-line bg-paper px-3 py-2.5 text-[12px] font-bold tracking-wide text-ink-soft uppercase; }
+    .a-table td { @apply border-b border-line px-3 py-3 align-top; }
+    .a-table tr:last-child td { @apply border-b-0; }
+    .a-pill { @apply inline-flex items-center rounded-full px-2.5 py-0.5 text-[12px] font-bold whitespace-nowrap; }
+    .a-pill-pending { @apply bg-mustard text-ink; }
+    .a-pill-confirmed, .a-pill-in_production { @apply bg-teal text-white; }
+    .a-pill-ready { @apply bg-[#038bcd] text-white; }
+    .a-pill-completed { @apply bg-[#d5f0dc] text-[#1b5a2c]; }
+    .a-pill-cancelled { @apply bg-line text-ink-soft; }
+    .num { font-variant-numeric: tabular-nums; }
+}

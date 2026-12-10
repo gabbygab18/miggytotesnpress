@@ -1,0 +1,92 @@
+{
+    "intro": "Thank you for choosing Miggy Totes N Press! We appreciate your trust in our products and services. To ensure a smooth and hassle-free transaction, please read and understand our terms and conditions before placing an order.",
+    "sections": [
+        {
+            "title": "Order confirmation",
+            "items": [
+                "All orders must be confirmed by the client before production.",
+                "A 50% down payment of the total order amount is required to secure the order and begin production.",
+                "The remaining 50% balance must be fully settled once the order is completed and before delivery or shipment.",
+                "Production will only begin once the required down payment has been received."
+            ]
+        },
+        {
+            "title": "Payment policy",
+            "items": [
+                "We accept GCash and bank transfers.",
+                "Down payments are non-refundable once the order has been confirmed and production or order preparation has commenced.",
+                "Any additional charges, including applicable invoice fees or special requests, will be communicated to the client."
+            ]
+        },
+        {
+            "title": "Production lead time",
+            "items": [
+                "Small orders: 5–7 working days.",
+                "Bulk orders: 7–14 working days, depending on the quantity and complexity of the order.",
+                "Saturdays, Sundays, and holidays are not included in the working-day count.",
+                "Lead time starts upon receipt of the down payment and final approval of the design or layout, when applicable.",
+                "Delays may occur due to unexpected production circumstances, material availability, or other factors beyond our control. Clients will be informed accordingly."
+            ]
+        },
+        {
+            "title": "Customized orders and design approval",
+            "items": [
+                "Clients are responsible for checking and approving all designs, layouts, spelling, measurements, colors, and other specifications before production.",
+                "Once the design has been approved and production has started, changes or revisions may no longer be accommodated.",
+                "Any changes requested after approval may incur additional charges and may affect the production schedule.",
+                "Actual product colors may slightly vary due to differences in screen displays, fabric batches, and printing processes."
+            ]
+        },
+        {
+            "title": "Shipping and delivery",
+            "items": [
+                "All shipping and delivery fees are shouldered by the client.",
+                "We accommodate deliveries through Lalamove and Shopee Checkout, when applicable.",
+                "Miggy Totes N Press is not liable for delays, damages, lost parcels, or other inconveniences caused by third-party couriers during transportation.",
+                "Clients are responsible for providing accurate delivery information and ensuring someone is available to receive the order.",
+                "Shipping arrangements and courier concerns must be coordinated with the respective courier service."
+            ]
+        },
+        {
+            "title": "No return, no exchange policy",
+            "items": [
+                "All orders are considered final once completed and released.",
+                "We do not accept returns or exchanges for customized, personalized, or made-to-order products due to changes in client preference, incorrect information provided, or approved design specifications.",
+                "Any legitimate production-related concerns must be reported within 24 hours of receiving the order, accompanied by clear photos or videos for proper assessment.",
+                "Each concern will be reviewed and evaluated by our team."
+            ]
+        },
+        {
+            "title": "Product variations",
+            "items": [
+                "Minor variations in fabric shade, texture, measurements, and printing results may occur due to material batches and the nature of the production process.",
+                "Such minor variations are normal and do not automatically constitute product defects.",
+                "We always strive to maintain consistent quality in every order."
+            ]
+        },
+        {
+            "title": "Order cancellation",
+            "items": [
+                "Once production has started, cancellation of the order will no longer be accepted.",
+                "Down payments are non-refundable.",
+                "Any additional costs incurred due to client-requested changes or cancellations may be charged accordingly."
+            ]
+        },
+        {
+            "title": "Client responsibilities",
+            "items": [
+                "Clients must provide complete and accurate order details, including quantities, sizes, designs, delivery addresses, and contact information.",
+                "Clients must review and approve all order details before production.",
+                "Failure to provide timely approvals, payments, or necessary information may affect the agreed production and delivery schedule."
+            ]
+        },
+        {
+            "title": "Agreement",
+            "text": [
+                "By placing an order and submitting the required down payment, the client acknowledges that they have read, understood, and agreed to all the terms and conditions stated above.",
+                "Miggy Totes N Press reserves the right to enforce these policies to ensure fair transactions and maintain the quality of our products and services."
+            ]
+        }
+    ],
+    "closing": "Thank you for your continued trust and support!"
+}
