@@ -2,7 +2,7 @@ import { db, mediaUrl, must, thumbUrl } from './supabase';
 import { TIERS } from './pricing';
 import type { Addon, Color, NavCategory, OrderView, PaymentAccount, ProductCard, ProductDetail, Size, Store } from './types';
 
-export const SITE_NAME = "Miggy N' Press";
+export const SITE_NAME = 'Miggy Totes N Press';
 
 /** Title + description for a page's <head>. */
 export const meta = (title: string | null, description: string) => ({
