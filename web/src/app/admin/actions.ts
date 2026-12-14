@@ -187,8 +187,8 @@ const colorRow = z.object({
     hex: z.preprocess(clean, z.string().regex(/^#[0-9a-fA-F]{6}$/, 'The swatch color format is invalid.').nullable()),
     fabric: text('fabric', 60),
     price: numeric('extra price', 0, 99999),
-    image: z.unknown(),
-    remove_image: z.unknown(),
+    image: z.unknown().optional(), // absent when no photo is picked; Zod 4 rejects a missing z.unknown() key
+    remove_image: z.unknown().optional(),
 });
 
 const productSchema = z.object({
