@@ -28,11 +28,19 @@ const text = (field: string, max: number, required = false) => {
 
 const numeric = (field: string, min: number, max: number, { int = false, required = false } = {}) => {
     let n = z
-        .number({ error: (i) => (i.input == null ? `The ${field} field is required.` : `The ${field} field must be ${int ? 'an integer' : 'a number'}.`) })
+        .number({ error: (i) => (i.input == null ? `The ${field} field is required.` : `The ${field} field must be ${int ? 'a whole number' : 'a number'}, e.g. 150.`) })
         .min(min, `The ${field} field must be at least ${min}.`)
         .max(max, `The ${field} field must not be greater than ${max}.`);
     if (int) n = n.int(`The ${field} field must be an integer.`);
-    return z.preprocess((v) => (clean(v) === null ? null : Number(clean(v))), required ? n : n.nullable());
+    return z.preprocess(toNumber, required ? n : n.nullable());
+};
+
+/** "₱1,500", "P150", "150 pesos", "150.00" → a number; blank → null; anything else → NaN (an error). */
+const toNumber = (v: unknown) => {
+    const s = clean(v);
+    if (typeof s !== 'string') return s === null ? null : Number(s);
+    const t = s.replace(/₱|php|pesos?|,|\s/gi, '').replace(/^p(?=[\d.])/i, '');
+    return t === '' ? null : Number(t);
 };
 
 function check<T extends z.ZodType>(schema: T, input: unknown): { data?: z.infer<T>; errors?: string[] } {

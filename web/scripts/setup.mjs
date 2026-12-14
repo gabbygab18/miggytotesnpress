@@ -25,7 +25,7 @@ async function schema() {
 
 async function admin() {
     const db = supabase();
-    const email = env('ADMIN_EMAIL').toLowerCase();
+    const email = env('ADMIN_EMAIL').trim().toLowerCase();
     const { error } = await db.auth.admin.createUser({ email, password: env('ADMIN_PASSWORD'), email_confirm: true });
     if (error && !/already/i.test(error.message)) throw new Error(error.message);
     await db.from('admins').upsert({ email });
