@@ -43,7 +43,7 @@ export default function ProductForm({ product, categories, addons, action, remov
 
                     <section className="a-card p-5">
                         <h2 className="text-[17px] font-bold">Sizes & prices per piece</h2>
-                        <p className="mt-1 text-[13px] text-ink-soft">Retail = 30–299 pcs · Wholesale = 300–599 pcs · Bulk = 600 pcs & up. Leave Wholesale/Bulk blank to use the price before it. No sizes = “ask for a quote”.</p>
+                        <p className="mt-1 text-[13px] text-ink-soft">Retail = 30–299 pcs · Wholesale = 300–599 pcs · Bulk = 600 pcs & up. Leave Wholesale/Bulk blank to use the price before it. Only one price? Fill in Retail and leave Size blank. No sizes = “ask for a quote”.</p>
                         <div className="mt-4 overflow-x-auto">
                             <table className="a-table min-w-[640px]" id="sizes">
                                 <thead><tr><th>Size</th><th>Dimensions (in)</th><th>Retail ₱</th><th>Wholesale ₱</th><th>Bulk ₱</th><th></th></tr></thead>

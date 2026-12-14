@@ -179,7 +179,7 @@ const sizeRow = z
         wholesale: numeric('wholesale price', 0, 999999),
         bulk: numeric('bulk price', 0, 999999),
     })
-    .refine((s) => s.label === null || s.retail !== null, 'Each size needs at least a retail price.');
+    .refine((s) => (s.label === null && s.wholesale === null && s.bulk === null) || s.retail !== null, 'Each size needs at least a retail price.');
 
 const colorRow = z.object({
     id: numeric('color', 1, Number.MAX_SAFE_INTEGER, { int: true }),
@@ -266,8 +266,8 @@ export async function saveProduct(id: number | null, fd: FormData): Promise<Erro
     // Sizes are replaced wholesale; orders keep their own copy of the label and price.
     must(await sb.from('product_sizes').delete().eq('product_id', pid));
     const sizes = data.sizes
-        .filter((s) => s.label)
-        .map((s, i) => ({ product_id: pid, label: s.label, dimensions: s.dimensions, retail: s.retail, wholesale: s.wholesale, bulk: s.bulk, sort: i }));
+        .filter((s) => s.label || s.retail !== null) // a price with no size name is the product's one size
+        .map((s, i) => ({ product_id: pid, label: s.label ?? 'Standard', dimensions: s.dimensions, retail: s.retail, wholesale: s.wholesale, bulk: s.bulk, sort: i }));
     if (sizes.length) must(await sb.from('product_sizes').insert(sizes));
 
     // Colors keep their id so their photos survive a save; rows taken off the form are deleted.
