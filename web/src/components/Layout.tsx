@@ -68,8 +68,8 @@ function Header({ onMenu }: any) {
     return (
         <header className="no-print sticky top-0 z-30 border-b-2 border-line bg-paper">
             <div className="flex h-[72px] items-center justify-between gap-4 px-4">
-                <Link href="/" className="shrink-0" aria-label="Miggy N' Press home">
-                    <img src="/images/brand/logo-sm.webp" alt="Miggy N' Press" width="360" height="243" className="h-[54px] w-auto" />
+                <Link href="/" className="shrink-0" aria-label="Miggy Totes N Press home">
+                    <img src="/images/brand/logo-sm.webp" alt="Miggy Totes N Press" width="360" height="243" className="h-[54px] w-auto" />
                 </Link>
                 <nav aria-label="Main" className="hidden lg:block">
                     <ul className="flex items-center">

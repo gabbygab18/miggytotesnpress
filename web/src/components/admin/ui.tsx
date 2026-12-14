@@ -55,7 +55,7 @@ export function LoginForm() {
     const [state, action] = useActionState(login, {});
     return (
         <form action={action} className="w-full max-w-sm rounded-3xl bg-white p-7 shadow-[0_24px_60px_-20px_rgb(0_0_0/0.5)]">
-            <img src="/images/brand/logo-sm.webp" alt="Miggy N' Press" className="mx-auto -mt-2 h-auto w-48" />
+            <img src="/images/brand/logo-sm.webp" alt="Miggy Totes N Press" className="mx-auto -mt-2 h-auto w-48" />
             <h1 className="mt-4 text-center text-[18px] font-bold">Admin log in</h1>
             <div className="mt-5 space-y-4">
                 <div>

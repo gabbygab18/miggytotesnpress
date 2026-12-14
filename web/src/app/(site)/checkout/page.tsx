@@ -3,7 +3,7 @@ import { db, mediaUrl, must } from '@/lib/supabase';
 import { FULFILMENT, addonData, colorData, tidy } from '@/lib/shop';
 import { one, pageMeta, type Search } from '@/lib/page';
 
-export const metadata = { ...pageMeta('Checkout', "Send your order to Miggy N' Press."), robots: { index: false } };
+export const metadata = { ...pageMeta('Checkout', "Send your order to Miggy Totes N Press."), robots: { index: false } };
 
 /** The bag link carries the size ids, so checkout shows today's prices rather than whatever was saved in the browser. */
 export default async function Page({ searchParams }: Search) {

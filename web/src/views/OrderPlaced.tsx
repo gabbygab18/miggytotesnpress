@@ -71,7 +71,7 @@ export default function OrderPlaced({ order, accounts }: { order: OrderView; acc
     const hasDesign = Boolean(order.designLink || order.designFile);
 
     const message = [
-        `Hi Miggy N' Press! Here’s my payment for order ${order.reference}.`,
+        `Hi Miggy Totes N Press! Here’s my payment for order ${order.reference}.`,
         `Name: ${order.name}`,
         `Amount: ${money(order.balance)}`,
         order.viaShopee ? 'Please send me the Shopee checkout link.' : `Attached: payment screenshot${hasDesign ? '' : ' and my design'}.`,

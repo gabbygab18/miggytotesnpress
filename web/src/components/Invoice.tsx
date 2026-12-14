@@ -7,7 +7,7 @@ export default function Invoice({ order, ref }: any) {
     return (
         <article ref={ref} className="mx-auto max-w-[760px] border-2 border-line bg-white p-6 text-[14px] sm:p-8 print:border-0 print:p-0">
             <header className="flex flex-wrap items-start justify-between gap-4 border-b-2 border-line pb-5">
-                <img src="/images/brand/logo-sm.webp" alt="Miggy N' Press" className="h-auto w-40" />
+                <img src="/images/brand/logo-sm.webp" alt="Miggy Totes N Press" className="h-auto w-40" />
                 <div className="text-right">
                     <p className="display text-[26px] text-red">Invoice</p>
                     <p className="num font-bold">{order.invoice}</p>

@@ -61,7 +61,7 @@ export default function Contact({ subject }: any) {
                             </ul>
                             {store.mapQuery && (
                                 <iframe
-                                    title="Map to Miggy N' Press"
+                                    title="Map to Miggy Totes N Press"
                                     src={`https://www.google.com/maps?q=${encodeURIComponent(store.mapQuery)}&output=embed`}
                                     loading="lazy"
                                     referrerPolicy="no-referrer-when-downgrade"

@@ -14,7 +14,7 @@ async function find(slug: string) {
 export async function generateMetadata({ params }: P): Promise<Metadata> {
     const p = await find((await params).slug);
     if (!p) return {};
-    const text = p.description || `${p.name} from Miggy N' Press.`;
+    const text = p.description || `${p.name} from Miggy Totes N Press.`;
     return pageMeta(p.name, text.length > 155 ? `${text.slice(0, 155)}...` : text);
 }
 

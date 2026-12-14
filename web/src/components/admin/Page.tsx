@@ -14,7 +14,7 @@ export async function AdminPage({ title, heading, sub, actions, children }: { ti
     const error = jar.get('flash_error')?.value;
     return (
         <>
-            <title>{`${title} · Miggy N' Press`}</title>
+            <title>{`${title} · Miggy Totes N Press`}</title>
             <header className="flex flex-wrap items-end justify-between gap-4 border-b border-line px-4 pt-6 pb-4 sm:px-8">
                 <div>
                     <h1 className="font-display text-[32px] leading-none text-red">{heading ?? title}</h1>

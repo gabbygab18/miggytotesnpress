@@ -72,7 +72,7 @@ export default function Product({ product, related }: any) {
             qty,
         });
 
-    const ask = `Hi Miggy N' Press! I'd like to ask about ${product.name}.`;
+    const ask = `Hi Miggy Totes N Press! I'd like to ask about ${product.name}.`;
 
     return (
         <>

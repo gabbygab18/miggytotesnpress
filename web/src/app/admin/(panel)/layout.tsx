@@ -15,7 +15,7 @@ export default async function PanelLayout({ children }: { children: React.ReactN
             <aside className="bg-teal-deep text-white lg:sticky lg:top-0 lg:h-dvh">
                 <Link href="/admin" className="flex items-center gap-3 px-4 py-4">
                     <img src="/images/brand/monogram.webp" alt="" className="h-11 w-auto" />
-                    <span className="leading-none"><span className="font-display text-[20px]">Miggy N' Press</span><span className="mt-1 block text-[11px] font-semibold tracking-[0.25em] text-mustard uppercase">Admin</span></span>
+                    <span className="leading-none"><span className="block font-display text-[20px] text-balance">Miggy Totes N Press</span><span className="mt-1 block text-[11px] font-semibold tracking-[0.25em] text-mustard uppercase">Admin</span></span>
                 </Link>
                 <Nav
                     items={[

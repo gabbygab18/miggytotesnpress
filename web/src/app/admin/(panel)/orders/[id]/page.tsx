@@ -26,7 +26,7 @@ export default async function Page({ params }: Params<{ id: string }>) {
     // Signed: opens the customer's order page without the phone lookup.
     const customerLink = `${process.env.NEXT_PUBLIC_SITE_URL}/orders/${order.reference}/view?signature=${orderLinkSignature(order.reference)}`;
     const message = [
-        `Hi ${order.customer_name.split(' ')[0]}! This is Miggy N' Press.`,
+        `Hi ${order.customer_name.split(' ')[0]}! This is Miggy Totes N Press.`,
         `Here's your order ${order.reference}.`,
         `Total: ${money(total)}${Number(order.shipping_fee) > 0 ? ` (incl. ${money(order.shipping_fee)} delivery)` : ''}`,
         Number(order.amount_paid) > 0 ? `Paid: ${money(order.amount_paid)}` : null,
@@ -83,7 +83,7 @@ export default async function Page({ params }: Params<{ id: string }>) {
                         <div className="flex flex-wrap gap-2">
                             <CopyButton text={message} label="Copy message" copied="Copied ✓" />
                             {order.email && (
-                                <a className="a-btn a-btn-ghost" href={`mailto:${order.email}?subject=${encodeURIComponent(`Your Miggy N' Press order ${order.reference}`)}&body=${encodeURIComponent(message)}`}>Email {order.email}</a>
+                                <a className="a-btn a-btn-ghost" href={`mailto:${order.email}?subject=${encodeURIComponent(`Your Miggy Totes N Press order ${order.reference}`)}&body=${encodeURIComponent(message)}`}>Email {order.email}</a>
                             )}
                         </div>
                     </section>
